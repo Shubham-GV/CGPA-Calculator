@@ -8,7 +8,7 @@ const percentEl = document.getElementById("percentage");
 
 let semesters = load();
 
-// ---------- State ----------
+
 function newSubject() {
   return { name: "", credits: "", grade: "" };
 }
